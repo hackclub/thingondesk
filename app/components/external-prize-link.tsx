@@ -1,12 +1,6 @@
 "use client";
 
-import {
-  useEffect,
-  useId,
-  useState,
-  type AnchorHTMLAttributes,
-  type ReactNode,
-} from "react";
+import { useEffect, useId, useState, type AnchorHTMLAttributes, type ReactNode } from "react";
 
 type ExternalPrizeLinkProps = Omit<
   AnchorHTMLAttributes<HTMLAnchorElement>,
@@ -36,16 +30,10 @@ export function ExternalPrizeLink({
       }
     };
 
-    window.addEventListener(
-      "thingondesk:external-link-confirm",
-      closeOtherConfirmations,
-    );
+    window.addEventListener("thingondesk:external-link-confirm", closeOtherConfirmations);
 
     return () => {
-      window.removeEventListener(
-        "thingondesk:external-link-confirm",
-        closeOtherConfirmations,
-      );
+      window.removeEventListener("thingondesk:external-link-confirm", closeOtherConfirmations);
     };
   }, [confirmId]);
 
@@ -111,10 +99,7 @@ export function ExternalPrizeLink({
               <p className="mt-4 text-sm font-black uppercase tracking-[0.14em] text-[#ef626c]">
                 Leaving thingondesk
               </p>
-              <p
-                id={`${confirmId}-title`}
-                className="mt-3 text-2xl font-black leading-tight"
-              >
+              <p id={`${confirmId}-title`} className="mt-3 text-2xl font-black leading-tight">
                 Open this in a new tab?
               </p>
               <p className="mx-auto mt-3 max-w-sm text-base font-semibold leading-7 text-[#251605]/72">

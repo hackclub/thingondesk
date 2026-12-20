@@ -4,12 +4,16 @@ default:
     just --list
 
 install:
-    pnpm install
+    bun install
 
 dev:
-    pnpm dev
+    bun dev
 build:
-    pnpm build
+    bun run build
 lint:
-    pnpm lint
-check: lint build
+    bun lint
+fmt:
+    bun format
+check: lint
+    bun format:check
+    bun run build

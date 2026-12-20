@@ -67,16 +67,8 @@ body {
 
 .paper-surface {
   background:
-    linear-gradient(
-      135deg,
-      rgba(247, 255, 247, 0.96),
-      rgba(226, 246, 247, 0.9)
-    ),
-    radial-gradient(
-      circle at 20% 10%,
-      rgba(226, 111, 88, 0.13),
-      transparent 32%
-    );
+    linear-gradient(135deg, rgba(247, 255, 247, 0.96), rgba(226, 246, 247, 0.9)),
+    radial-gradient(circle at 20% 10%, rgba(226, 111, 88, 0.13), transparent 32%);
 }
 
 .soft-shadow {

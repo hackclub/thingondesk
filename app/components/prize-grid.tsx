@@ -16,8 +16,7 @@ const prizes = [
     name: "Steam Gift Card $25",
     price: 27,
     href: "https://store.steampowered.com/digitalgiftcards/selectgiftcard",
-    image:
-      "https://store.fastly.steamstatic.com/public/images/gift/steam_logo_digitalgiftcard.png",
+    image: "https://store.fastly.steamstatic.com/public/images/gift/steam_logo_digitalgiftcard.png",
   },
   {
     name: "DUMOS 32 Inch Small Computer Desk",
@@ -59,22 +58,19 @@ const prizes = [
     name: "$5USD book grant (stackable)",
     price: 5,
     href: "https://www.barnesandnoble.com/",
-    image:
-      "https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/book_money.jpg?strip=all",
+    image: "https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/book_money.jpg?strip=all",
   },
   {
     name: "$30USD book grant",
     price: 35,
     href: "https://www.barnesandnoble.com/",
-    image:
-      "https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/book_money.jpg?strip=all",
+    image: "https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/book_money.jpg?strip=all",
   },
   {
     name: "$60USD book grant",
     price: 65,
     href: "https://www.barnesandnoble.com/",
-    image:
-      "https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/book_money.jpg?strip=all",
+    image: "https://etzq49yfnmd.exactdn.com/wp-content/uploads/2022/03/book_money.jpg?strip=all",
   },
 
   {
@@ -172,8 +168,7 @@ const prizes = [
     name: "ELECROW ESP32 E-Ink Display 5.79",
     price: 50,
     href: "https://www.amazon.com/ELECROW-CrowPanel-Compatible-Resolution-Interface/dp/B0FX4PDW6M/ref=sr_1_4?crid=220RBNUS20MZX&dib=eyJ2IjoiMSJ9.FIk-9zxreTfi4mj0DvG8JMCcZmihnyGlBYNCUpBssBqQOfbwoOb9c33Pw_lWLc9iAcFSePZy09xPg6VK1VKJcSI_C_jj7MjE3C1xZp1d1NY.eZqUCZcg1Y7B2B-UTWT0Y2OHpU3ML4LiD_Rq3bokGGg&dib_tag=se&keywords=eink%2Bdesk%2Bdisplay&qid=1782842642&sprefix=eink%2Bdesk%2Caps%2C176&sr=8-4&th=1",
-    image:
-      "https://images-na.ssl-images-amazon.com/images/I/61GPSXlWP7L._AC_UL348_SR348,348_.jpg",
+    image: "https://images-na.ssl-images-amazon.com/images/I/61GPSXlWP7L._AC_UL348_SR348,348_.jpg",
   },
   {
     name: "12 lbs of candy",
@@ -370,10 +365,7 @@ export function PrizeGrid() {
   }
 
   return (
-    <section
-      className="mx-auto w-full max-w-6xl"
-      aria-labelledby="prizes-heading"
-    >
+    <section className="mx-auto w-full max-w-6xl" aria-labelledby="prizes-heading">
       <div className="mx-auto max-w-3xl text-center">
         <h2
           id="prizes-heading"
@@ -382,9 +374,8 @@ export function PrizeGrid() {
           Need a way to display what you ship?
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-base font-medium leading-7 text-brand-dark/72 sm:text-lg">
-          Create something nice that you would want to keep on your desk, and
-          we&apos;ll send you a way to display it, or something else to keep on
-          your desk! or a desk itself!
+          Create something nice that you would want to keep on your desk, and we&apos;ll send you a
+          way to display it, or something else to keep on your desk! or a desk itself!
         </p>
       </div>
 

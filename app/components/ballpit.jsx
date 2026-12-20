@@ -176,10 +176,7 @@ class x {
     if (this.camera.isPerspectiveCamera && this.cameraFov) {
       if (this.cameraMinAspect && this.camera.aspect < this.cameraMinAspect) {
         this.#A(this.cameraMinAspect);
-      } else if (
-        this.cameraMaxAspect &&
-        this.camera.aspect > this.cameraMaxAspect
-      ) {
+      } else if (this.cameraMaxAspect && this.camera.aspect > this.cameraMaxAspect) {
         this.#A(this.cameraMaxAspect);
       } else {
         this.camera.fov = this.cameraFov;
@@ -190,8 +187,7 @@ class x {
   }
 
   #A(e) {
-    const t =
-      Math.tan(o.degToRad(this.cameraFov / 2)) / (this.camera.aspect / e);
+    const t = Math.tan(o.degToRad(this.cameraFov / 2)) / (this.camera.aspect / e);
     this.camera.fov = 2 * o.radToDeg(Math.atan(t));
   }
 
@@ -260,11 +256,7 @@ class x {
       if (e.isMesh && typeof e.material === "object" && e.material !== null) {
         Object.keys(e.material).forEach((t) => {
           const i = e.material[t];
-          if (
-            i !== null &&
-            typeof i === "object" &&
-            typeof i.dispose === "function"
-          ) {
+          if (i !== null && typeof i === "object" && typeof i.dispose === "function") {
             i.dispose();
           }
         });
@@ -494,8 +486,7 @@ class W {
   }
 
   update(e) {
-    const { config: t, center: i, positionData: s, sizeData: n, velocityData: o } =
-      this;
+    const { config: t, center: i, positionData: s, sizeData: n, velocityData: o } = this;
     let r = 0;
     if (t.controlSphere0) {
       r = 1;
@@ -604,10 +595,7 @@ class Y extends c {
         "RE_Direct( directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight );",
         "\n          RE_Direct( directLight, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, material, reflectedLight );\n          RE_Direct_Scattering(directLight, vUv, geometryPosition, geometryNormal, geometryViewDir, geometryClearcoatNormal, reflectedLight);\n        ",
       );
-      e.fragmentShader = e.fragmentShader.replace(
-        "#include <lights_fragment_begin>",
-        t,
-      );
+      e.fragmentShader = e.fragmentShader.replace("#include <lights_fragment_begin>", t);
       if (this.onBeforeCompile2) this.onBeforeCompile2(e);
     };
   }
@@ -657,10 +645,7 @@ class Z extends d {
   }
 
   #S() {
-    this.ambientLight = new f(
-      this.config.ambientColor,
-      this.config.ambientIntensity,
-    );
+    this.ambientLight = new f(this.config.ambientColor, this.config.ambientIntensity);
     this.add(this.ambientLight);
     this.light = new u(this.config.colors[0], this.config.lightIntensity);
     this.add(this.light);

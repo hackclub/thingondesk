@@ -4,8 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "thingondesk",
     short_name: "thingondesk",
-    description:
-      "Build a desk thing that shows time, progress, or growth and win desk prizes.",
+    description: "Build a desk thing that shows time, progress, or growth and win desk prizes.",
     start_url: "/",
     display: "standalone",
     background_color: "#ded6c4",

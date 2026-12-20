@@ -34,8 +34,7 @@ const ideaItems = [
   {
     title: "Activity visualization",
     copy: "A graph, light pattern, sculpture, chart, plant, or other view of what you worked on.",
-    image:
-      "https://docs.github.com/assets/cb-35216/images/help/profile/contributions-graph.png",
+    image: "https://docs.github.com/assets/cb-35216/images/help/profile/contributions-graph.png",
   },
   {
     title: "Digital calendar",
@@ -59,8 +58,7 @@ const faqItems: Array<{ question: string; answer: ReactNode }> = [
     question: "How do I submit?",
     answer: (
       <>
-        Finish your project, collect a short demo or a few photos, and follow
-        the{" "}
+        Finish your project, collect a short demo or a few photos, and follow the{" "}
         <ExternalPrizeLink
           href="https://forms.hackclub.com/t/t29rbw4xmRus"
           className="font-black text-[#ef626c] underline decoration-[#ef626c]/70 decoration-2 underline-offset-4 transition hover:text-[#251605]"
@@ -75,10 +73,7 @@ const faqItems: Array<{ question: string; answer: ReactNode }> = [
   {
     question: "Who can participate?",
     answer: (
-      <>
-        Teens ages 13-18 can join. thingondesk is hosted by Hack Club, and
-        everything is free.
-      </>
+      <>Teens ages 13-18 can join. thingondesk is hosted by Hack Club, and everything is free.</>
     ),
   },
   {
@@ -101,9 +96,8 @@ const faqItems: Array<{ question: string; answer: ReactNode }> = [
     question: "What should I build?",
     answer: (
       <>
-        Build anything that makes work feel more visible: a clock, tracker,
-        timer, calendar, growing plant, snow falling onto a street, status
-        display, or some other desk companion.
+        Build anything that makes work feel more visible: a clock, tracker, timer, calendar, growing
+        plant, snow falling onto a street, status display, or some other desk companion.
       </>
     ),
   },
@@ -187,8 +181,7 @@ export default function Home() {
             </h1>
 
             <p className="mt-5 max-w-3xl text-3xl font-black leading-tight text-brand-light drop-shadow-[0_4px_18px_rgba(0,0,0,0.5)] sm:text-4xl lg:text-5xl">
-              Make something to put on your desk we’ll give you something for
-              your desk
+              Make something to put on your desk we’ll give you something for your desk
             </p>
 
             <div className="mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
@@ -253,8 +246,8 @@ export default function Home() {
                 Build something people would keep on their desk.
               </h2>
               <p className="max-w-xl text-base font-medium leading-7 text-brand-dark/74 sm:text-lg">
-                It can be practical, weird, calm, flashy, analog-inspired, or
-                fully digital. The only rule is visible progress.
+                It can be practical, weird, calm, flashy, analog-inspired, or fully digital. The
+                only rule is visible progress.
               </p>
             </div>
 
@@ -270,12 +263,8 @@ export default function Home() {
                     </div>
                     <div className="h-px flex-1 bg-brand-dark/14" />
                   </div>
-                  <h3 className="text-xl font-black text-brand-dark">
-                    {item.title}
-                  </h3>
-                  <p className="mt-3 text-base leading-7 text-brand-dark/72">
-                    {item.copy}
-                  </p>
+                  <h3 className="text-xl font-black text-brand-dark">{item.title}</h3>
+                  <p className="mt-3 text-base leading-7 text-brand-dark/72">{item.copy}</p>
                 </div>
               ))}
             </div>
@@ -299,9 +288,8 @@ export default function Home() {
                 </h2>
               </div>
               <p className="max-w-xl text-lg font-semibold leading-8 text-[#251605]/72">
-                Software, hardware, physical devices, artwork, printed pieces,
-                and desk objects all count. The goal is a project that makes
-                time, progress, or work feel visible.
+                Software, hardware, physical devices, artwork, printed pieces, and desk objects all
+                count. The goal is a project that makes time, progress, or work feel visible.
               </p>
             </div>
 
@@ -321,9 +309,7 @@ export default function Home() {
                     />
                   </div>
                   <div className="p-5">
-                    <h3 className="text-xl font-black leading-tight">
-                      {idea.title}
-                    </h3>
+                    <h3 className="text-xl font-black leading-tight">{idea.title}</h3>
                     <p className="mt-3 text-base font-medium leading-7 text-[#251605]/70">
                       {idea.copy}
                     </p>
@@ -362,9 +348,7 @@ export default function Home() {
                   key={item.question}
                   className="rounded-lg border border-[#251605]/12 bg-[#f6e8ea]/72 p-5 shadow-[0_14px_32px_rgba(37,22,5,0.1)] transition hover:border-[#ef626c]/45 hover:bg-[#f6e8ea]"
                 >
-                  <h3 className="text-xl font-black leading-tight">
-                    {item.question}
-                  </h3>
+                  <h3 className="text-xl font-black leading-tight">{item.question}</h3>
                   <div className="mt-3 text-base font-medium leading-7 text-[#251605]/72">
                     {item.answer}
                   </div>
@@ -393,37 +377,21 @@ export default function Home() {
             >
               Slack
             </a>
-            <a
-              href="https://github.com/hackclub"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://github.com/hackclub" target="_blank" rel="noreferrer">
               GitHub
             </a>
-            <a
-              href="https://hackclub.com/privacy-and-terms/"
-              target="_blank"
-              rel="noreferrer"
-            >
+            <a href="https://hackclub.com/privacy-and-terms/" target="_blank" rel="noreferrer">
               Privacy
             </a>
           </div>
         </div>
         <p className="footer-love">
           made with{" "}
-          <a
-            href="https://hackclub.com/philosophy/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://hackclub.com/philosophy/" target="_blank" rel="noopener noreferrer">
             &lt;3
           </a>{" "}
           by{" "}
-          <a
-            href="https://github.com/ad-archer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a href="https://github.com/ad-archer" target="_blank" rel="noopener noreferrer">
             teens
           </a>{" "}
           for{" "}
@@ -443,70 +411,14 @@ export default function Home() {
         >
           <g fill="#7f796d">
             <circle cx="50" cy="50" r="30" />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(0 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(45 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(90 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(135 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(180 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(225 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(270 50 50)"
-            />
-            <rect
-              x="43"
-              y="4"
-              width="14"
-              height="22"
-              rx="3"
-              transform="rotate(315 50 50)"
-            />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(0 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(45 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(90 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(135 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(180 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(225 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(270 50 50)" />
+            <rect x="43" y="4" width="14" height="22" rx="3" transform="rotate(315 50 50)" />
           </g>
           <circle cx="50" cy="50" r="12" fill="#000" />
         </svg>

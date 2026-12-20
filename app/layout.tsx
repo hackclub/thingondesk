@@ -24,8 +24,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: "thingondesk",
-  description:
-    "Build a desk companion that shows time, progress, or growth and win desk prizes.",
+  description: "Build a desk companion that shows time, progress, or growth and win desk prizes.",
   icons: {
     icon: [
       {
@@ -48,15 +47,13 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "thingondesk",
-    description:
-      "Build a desk companion that shows time, progress, or growth and win desk prizes.",
+    description: "Build a desk companion that shows time, progress, or growth and win desk prizes.",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "thingondesk",
-    description:
-      "Build a desk companion that shows time, progress, or growth and win desk prizes.",
+    description: "Build a desk companion that shows time, progress, or growth and win desk prizes.",
   },
 };
 
@@ -66,10 +63,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
